@@ -1,0 +1,96 @@
+{
+  "page": "The kettle boils in 90 seconds. The body is stainless steel. The handle stays cool. The base uses 1500 watts. The lid opens with one hand. The cord stores under the base. The spout pours without dripping. The steel resists fingerprints. The light shows when the water is hot. The warranty covers 2 years.",
+  "visible_limit": 125,
+  "angles": [
+    {
+      "hook": "Still putting up with kettle habit a?",
+      "proof": "The kettle boils in 90 seconds.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The kettle boils in 90 seconds.",
+      "claims": [
+        "The kettle boils in 90 seconds."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit b?",
+      "proof": "The body is stainless steel.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The body is stainless steel.",
+      "claims": [
+        "The body is stainless steel."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit c?",
+      "proof": "The handle stays cool.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The handle stays cool.",
+      "claims": [
+        "The handle stays cool."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit d?",
+      "proof": "The base uses 1500 watts.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The base uses 1500 watts.",
+      "claims": [
+        "The base uses 1500 watts."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit e?",
+      "proof": "The lid opens with one hand.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The lid opens with one hand.",
+      "claims": [
+        "The lid opens with one hand."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit f?",
+      "proof": "The cord stores under the base.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The cord stores under the base.",
+      "claims": [
+        "The cord stores under the base."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit g?",
+      "proof": "The spout pours without dripping.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The spout pours without dripping.",
+      "claims": [
+        "The spout pours without dripping."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit h?",
+      "proof": "The steel resists fingerprints.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The steel resists fingerprints.",
+      "claims": [
+        "The steel resists fingerprints."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit i?",
+      "proof": "The light shows when the water is hot.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The light shows when the water is hot.",
+      "claims": [
+        "The light shows when the water is hot."
+      ]
+    },
+    {
+      "hook": "Still putting up with kettle habit j?",
+      "proof": "The warranty covers 2 years.",
+      "objection": "It feels like one more appliance.",
+      "primary": "The warranty covers 2 years.",
+      "claims": [
+        "The warranty covers 2 years."
+      ]
+    }
+  ]
+}
